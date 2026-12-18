@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08080d">
+  <meta name="description" content="CIEL — proyecto personal de inteligencia artificial.">
+  <title>CIEL — Personal AI</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #08080d;
+      color: #eeeaf5;
+      font-family: system-ui, sans-serif;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      padding: 25px 8%;
+      border-bottom: 1px solid #292435;
+      letter-spacing: 5px;
+      font-weight: 700;
+    }
+    main {
+      width: min(850px, 88%);
+      margin: auto;
+      padding: 90px 0;
+      text-align: center;
+    }
+    .symbol {
+      color: #b995ff;
+      font-size: 42px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: clamp(48px, 12vw, 90px);
+      letter-spacing: 12px;
+      margin: 0;
+    }
+    .subtitle {
+      color: #b995ff;
+      letter-spacing: 5px;
+      margin: 15px 0 35px;
+    }
+    p {
+      color: #aaa5b5;
+      line-height: 1.8;
+      font-size: 16px;
+    }
+    .links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 45px;
+    }
+    a {
+      color: #d7c5ff;
+      border: 1px solid #51416c;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    a:hover {
+      background: #21182f;
+      border-color: #b995ff;
+    }
+    footer {
+      text-align: center;
+      padding: 25px;
+      border-top: 1px solid #292435;
+      color: #777180;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <header>☤ CIEL</header>
+
+  <main>
+    <div class="symbol">✧</div>
+    <h1>CIEL</h1>
+    <div class="subtitle">PERSONAL AI</div>
+
+    <p>
+      Un proyecto independiente de inteligencia artificial,
+      diseñado para explorar la conversación, el conocimiento
+      y la asistencia digital con atención a la privacidad.
+    </p>
+
+    <div class="links">
+      <a href="privacy.html">Privacidad</a>
+      <a href="terms.html">Condiciones</a>
+      <a href="data-deletion.html">Datos y eliminación</a>
+    </div>
+  </main>
+
+  <footer>
+    CIEL Personal AI · Proyecto independiente
+  </footer>
+</body>
+</html>
